@@ -13,10 +13,10 @@ set -o pipefail
 
 #threshold 
 Disk_Threshold=80
-Mem_Threshold=75
-CPU_Threshold=75
+Mem_Threshold=70
+CPU_Threshold=70
 
-Log_file=monitor.log
+LOG_FILE=monitor.log
 
 echo " Sysytem monitoring report "
 echo " Date=$(date)"
@@ -24,7 +24,7 @@ echo " -------------------------- "
 
 # To monitor disk usage and display warnings beyond a defined threshold
 
-Disk_Usage=$(df -h/ | awk 'NR==2{print $5}' | tr -d '%')
+Disk_Usage=$(df -h / | awk 'NR==2{print $5}' | tr -d '%')
 echo "Disk_Usage=${Disk_Usage}%"
  
 if [ "$Disk_Usage" -gt "$Disk_Threshold" ]; then
