@@ -58,4 +58,4 @@ echo "-------------------------------------"
 echo "Top 5 Memory Consuming Processes:"
 ps aux --sort=-%mem | head -6
 
-echo "===== Monitoring Completed ====="
+echo "===== Monitoring Completed *****"
